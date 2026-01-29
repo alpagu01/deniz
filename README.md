@@ -1,0 +1,2 @@
+# deniz
+denize girmek eğlenceli
